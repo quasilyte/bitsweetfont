@@ -2,9 +2,9 @@
 
 ## Overview
 
-* Runes: 181
+* Runes: 197
 * Sizes: `1`, `1.3`
-* Generation date: 1 of March 2026
+* Generation date: 27 of November 2026
 * Missing rune resolution: stub
 
 ## UTF-8 Runes
@@ -105,8 +105,24 @@
 | \| | 124 | common |
 | \} | 125 | common |
 | ~ | 126 | common |
+| ¡ | 161 | es |
 | ° | 176 | symbols |
+| ¿ | 191 | es |
+| Á | 193 | es |
+| É | 201 | es |
+| Í | 205 | es |
+| Ñ | 209 | es |
+| Ó | 211 | es |
 | × | 215 | symbols |
+| Ú | 218 | es |
+| Ü | 220 | es |
+| á | 225 | es |
+| é | 233 | es |
+| í | 237 | es |
+| ñ | 241 | es |
+| ó | 243 | es |
+| ú | 250 | es |
+| ü | 252 | es |
 | Ё | 1025 | ru |
 | А | 1040 | ru |
 | Б | 1041 | ru |

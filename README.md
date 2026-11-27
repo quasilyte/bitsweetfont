@@ -6,10 +6,11 @@
 
 A bitmap font for Go, made with [bitfontier](https://github.com/quasilyte/bitfontier). It's designed to be used in pixel art games.
 
-Currently, it only supports two "languages" and some extra symbols:
+Currently, it only supports three "languages" and some extra symbols:
 
 * English
 * Russian
+* Spanish
 * Extra misc symbols
 
 It has two base sizes: `1` and `1.3`. If you take `Scale()` function into account, we get many sizes to choose from:
